@@ -1,0 +1,45 @@
+# --- Python & System ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+
+# --- Datasets & Large Files ---
+# ละเว้นไฟล์บีบอัดทั้งหมด (zip, rar, 7z)
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# ละเว้นไฟล์โมเดลขนาดใหญ่ (PyTorch, TensorFlow, etc.)
+*.pth
+*.h5
+*.ckpt
+*.weights
+*.onnx
+
+# --- Specific Project Data ---
+# Niku Project: ละเว้นโฟลเดอร์ที่มีรูปภาพจำนวนมาก
+**/niku_in/
+**/niku_out/
+**/niku_exre/
+**/niku_tsfn/
+
+# Autoencode Project: ละเว้นข้อมูลที่อาจเกิดขึ้นจากการรัน
+**/frames/
+
+# ละเว้นไฟล์ผลลัพธ์การทดลอง (.niku)
+*.niku
+
+# --- Exceptions ---
+# ถ้าต้องการเก็บไฟล์ CSV ขนาดเล็กไว้ (เช่น weather_simple.csv) 
+# ให้เอาเครื่องหมาย # หน้าบรรทัดข้างล่างออกถ้าต้องการละเว้น CSV ทั้งหมด
+# *.csv
